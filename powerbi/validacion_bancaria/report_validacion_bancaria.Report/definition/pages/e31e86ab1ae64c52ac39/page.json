@@ -4,7 +4,7 @@
   "displayName": "Odoo · HORECA",
   "displayOption": "FitToPage",
   "height": 1000,
-  "width": 1440,
+  "width": 1600,
   "objects": {
     "background": [
       {
@@ -14,7 +14,7 @@
               "color": {
                 "expr": {
                   "Literal": {
-                    "Value": "'#F1F5F9'"
+                    "Value": "'#F7F8FA'"
                   }
                 }
               }

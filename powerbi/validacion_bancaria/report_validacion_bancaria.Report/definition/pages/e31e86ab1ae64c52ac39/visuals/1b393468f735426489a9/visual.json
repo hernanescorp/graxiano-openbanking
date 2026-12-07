@@ -60,7 +60,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EAF2FE'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
                 }
@@ -91,7 +91,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#D6E1EB'"
+                      "Value": "'#E5E7EB'"
                     }
                   }
                 }
@@ -100,7 +100,14 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "10D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }
@@ -113,7 +120,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Líneas de pedido en la selección'"
+                  "Value": "'Total de líneas de pedido en la selección'"
                 }
               }
             }
@@ -126,28 +133,28 @@
             "top": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
+                  "Value": "6D"
                 }
               }
             },
             "bottom": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
+                  "Value": "6D"
                 }
               }
             },
             "left": {
               "expr": {
                 "Literal": {
-                  "Value": "16D"
+                  "Value": "8D"
                 }
               }
             },
             "right": {
               "expr": {
                 "Literal": {
-                  "Value": "16D"
+                  "Value": "8D"
                 }
               }
             }
@@ -170,13 +177,39 @@
             "verticalSpacing": {
               "expr": {
                 "Literal": {
-                  "Value": "4D"
+                  "Value": "2D"
                 }
               }
             }
           },
           "selector": {
             "id": "default"
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
           }
         }
       ]
@@ -248,66 +281,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fillColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF2FE'"
-                    }
-                  }
-                }
-              }
-            },
-            "transparency": {
-              "expr": {
-                "Literal": {
-                  "Value": "0D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        }
-      ],
-      "accentBar": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Left'"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1553A1'"
-                    }
-                  }
-                }
-              }
-            },
-            "width": {
-              "expr": {
-                "Literal": {
-                  "Value": "4D"
+                  "Value": "false"
                 }
               }
             }
@@ -330,7 +304,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Líneas de pedido'"
+                  "Value": "'Líneas'"
                 }
               }
             },
@@ -351,7 +325,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "10D"
                 }
               }
             },
@@ -360,16 +334,16 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#475D73'"
+                      "Value": "'#6B7280'"
                     }
                   }
                 }
               }
             },
-            "bold": {
+            "textWrap": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             }
@@ -399,7 +373,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "32D"
+                  "Value": "25D"
                 }
               }
             },
@@ -415,7 +389,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1553A1'"
+                      "Value": "'#111827'"
                     }
                   }
                 }
@@ -444,10 +418,10 @@
     }
   },
   "position": {
-    "x": 24,
-    "y": 136,
-    "width": 448,
-    "height": 112,
+    "x": 1064,
+    "y": 128,
+    "width": 152,
+    "height": 80,
     "z": 4,
     "tabOrder": 4
   }

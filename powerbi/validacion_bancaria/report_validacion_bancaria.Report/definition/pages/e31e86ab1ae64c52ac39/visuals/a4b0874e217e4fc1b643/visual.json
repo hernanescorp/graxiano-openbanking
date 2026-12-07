@@ -15,12 +15,12 @@
                       "Entity": "whatsapp_order_lines"
                     }
                   },
-                  "Property": "product_raw"
+                  "Property": "quantity_raw.2"
                 }
               },
-              "queryRef": "whatsapp_order_lines.product_raw",
-              "nativeQueryRef": "Producto",
-              "displayName": "Producto",
+              "queryRef": "whatsapp_order_lines.quantity_raw.2",
+              "nativeQueryRef": "Unidad",
+              "displayName": "Unidad",
               "active": true
             }
           ]
@@ -82,9 +82,29 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1553A1'"
+                      "Value": "'#2845E8'"
                     }
                   }
+                }
+              }
+            },
+            "borderShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -94,6 +114,20 @@
       "categoryAxis": [
         {
           "properties": {
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Categorical'"
+                }
+              }
+            },
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
             "fontFamily": {
               "expr": {
                 "Literal": {
@@ -113,16 +147,9 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#475D73'"
+                      "Value": "'#6B7280'"
                     }
                   }
-                }
-              }
-            },
-            "showAxisTitle": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
                 }
               }
             },
@@ -136,14 +163,14 @@
             "innerPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "30D"
+                  "Value": "46D"
                 }
               }
             },
             "maxMarginFactor": {
               "expr": {
                 "Literal": {
-                  "Value": "40D"
+                  "Value": "34D"
                 }
               }
             }
@@ -153,6 +180,13 @@
       "valueAxis": [
         {
           "properties": {
+            "start": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
             "show": {
               "expr": {
                 "Literal": {
@@ -167,7 +201,32 @@
                 }
               }
             },
-            "start": {
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#6B7280'"
+                    }
+                  }
+                }
+              }
+            },
+            "labelPrecision": {
               "expr": {
                 "Literal": {
                   "Value": "0D"
@@ -178,6 +237,17 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E5E7EB'"
+                    }
+                  }
                 }
               }
             }
@@ -220,7 +290,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#182B42'"
+                      "Value": "'#111827'"
                     }
                   }
                 }
@@ -229,7 +299,14 @@
             "labelPrecision": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "0L"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }
@@ -251,7 +328,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Líneas de pedido por producto'"
+                  "Value": "'Líneas por unidad registrada'"
                 }
               }
             },
@@ -262,21 +339,21 @@
                 }
               }
             },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            },
             "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#182B42'"
+                      "Value": "'#111827'"
                     }
                   }
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "15D"
                 }
               }
             },
@@ -350,7 +427,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#D6E1EB'"
+                      "Value": "'#E5E7EB'"
                     }
                   }
                 }
@@ -359,7 +436,14 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "10D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }
@@ -372,7 +456,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Productos ordenados de mayor a menor por número de líneas de pedido'"
+                  "Value": "'Frecuencia de uso de cada unidad, medida en líneas de pedido'"
                 }
               }
             }
@@ -385,14 +469,14 @@
             "top": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "16D"
                 }
               }
             },
             "bottom": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "16D"
                 }
               }
             },
@@ -406,7 +490,33 @@
             "right": {
               "expr": {
                 "Literal": {
-                  "Value": "20D"
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -416,11 +526,11 @@
     }
   },
   "position": {
-    "x": 848,
-    "y": 272,
-    "width": 568,
-    "height": 296,
-    "z": 8,
-    "tabOrder": 8
+    "x": 1064,
+    "y": 600,
+    "width": 496,
+    "height": 368,
+    "z": 9,
+    "tabOrder": 9
   }
 }
