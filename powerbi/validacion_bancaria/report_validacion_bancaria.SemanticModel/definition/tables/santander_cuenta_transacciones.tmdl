@@ -87,7 +87,7 @@ table santander_cuenta_transacciones
 
 	column 'transaction_json.value_date'
 		dataType: dateTime
-		formatString: Long Date
+		formatString: Short Date
 		lineageTag: a7ba4396-fbbc-4e65-9fb2-01824f92bf9d
 		summarizeBy: none
 		sourceColumn: transaction_json.value_date
