@@ -23,6 +23,14 @@ resources:
             source: WORKSPACE
           max_retries: 1
           min_retry_interval_millis: 60000
+        
+        - task_key: notify_orders
+          depends_on:
+            - task_key: ingest_orders
+          notebook_task:
+            notebook_path: ../notebooks/05_notify_whatsapp_orders.py.ipynb
+            source: WORKSPACE
+          max_retries: 0
 
       queue:
         enabled: true
